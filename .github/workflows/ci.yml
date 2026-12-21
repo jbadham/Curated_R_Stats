@@ -1,0 +1,8 @@
+on: { push: { branches: [main] } }
+permissions: { contents: write }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git config user.name bot && git config user.email bot@users.noreply.github.com && pip install mkdocs-material && mkdocs gh-deploy --force
