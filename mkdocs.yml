@@ -1,0 +1,7 @@
+site_name: Curated materials for R
+theme:
+  name: material
+  features:
+    - navigation.footer  # Automatic Next / Previous links at bottom
+    - navigation.top     # "Back to top" button
+    - search.suggest     # Search autocomplete
